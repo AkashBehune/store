@@ -8,7 +8,7 @@ public class welecomeController {
 
     @GetMapping("/welcome")
     public String welcome() {
-        return "Welcome to spring boot world program";
+        return "Welcome to spring boot world program code";
     }
 
 }
